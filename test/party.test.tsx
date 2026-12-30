@@ -142,7 +142,10 @@ it("shares cursor and place only on opt-in, invites, follows and exits", async (
 	assert.ok(allowed("/w/team/123?app=pi.coding.app"));
 	page.render(
 		<>
-			<Companion label="Alice" />
+			<div data-party-ui="" data-party-app="">
+				<span>Channel content</span>
+				<Companion label="Alice" />
+			</div>
 			<Companion label="Bob" />
 		</>,
 	);
@@ -156,7 +159,9 @@ it("shares cursor and place only on opt-in, invites, follows and exits", async (
 	await page.user.click(await a.findByText("Gather here"));
 	await page.screen.findByText(/invites you to/);
 	await page.user.click(await page.screen.findByText("Join"));
-	document.body.dispatchEvent(new PointerEvent("pointerdown", { bubbles: true, clientX: 105, clientY: 150 }));
+	page.screen
+		.getByText("Channel content")
+		.dispatchEvent(new PointerEvent("pointerdown", { bubbles: true, clientX: 105, clientY: 150 }));
 	await waitFor(() => assert.ok(document.querySelector('[style*="translate3d"]')));
 	await page.user.click(await b.findByText("Follow"));
 	await page.screen.findByText("Stop · Esc");

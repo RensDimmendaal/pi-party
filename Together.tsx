@@ -314,7 +314,9 @@ export function Together({
 		function point(e: PointerEvent) {
 			if (
 				!(e.target instanceof Element) ||
-				e.target.closest("[data-party-ui],input,textarea,[contenteditable=true],[role=dialog]")
+				e.target.closest(
+					"[data-party-ui]:not([data-party-app]),input,textarea,select,[contenteditable=true],[role=dialog]",
+				)
 			)
 				return;
 			const ping = e.type === "pointerdown";

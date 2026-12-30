@@ -115,7 +115,7 @@ function Shell({
 	}
 	const label = here.kind === "ready" ? here.held.data.info.name || "Global" : "Workspace";
 	return (
-		<div className={`${p.root} ${s.app}`} data-party-ui="">
+		<div className={`${p.root} ${s.app}`} data-party-ui="" data-party-app="">
 			<aside className={s.rail}>
 				<div className={s.brand}>
 					<PartyPopper size={23} />
