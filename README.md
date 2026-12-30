@@ -2,7 +2,7 @@
 
 **Make Pi Roam feel like a place where people are working together.**
 
-Pi Party is for small teams, friends and study groups using the same Pi Roam as a multiplayer workspace. You can see who’s around, drop into a call, and look at the same thing without leaving the chat where the work is happening.
+Pi Party is for people who use Pi Roam together. You can see who’s around, drop into a call, and look at the same thing without leaving the chat where the work is happening.
 
 > [!WARNING]
 > This is slop. Use it however you like.
