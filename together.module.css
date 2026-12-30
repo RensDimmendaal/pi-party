@@ -1,0 +1,152 @@
+.card {
+	background: linear-gradient(125deg, #2b2944, #1b2b36);
+	border: 1px solid #454563;
+	border-radius: 14px;
+	margin-top: 14px;
+	padding: 12px;
+	display: grid;
+	gap: 9px;
+}
+.card strong,
+.card label,
+.peer div,
+.banner {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+}
+.card strong {
+	color: #cbbaff;
+	font-size: 14px;
+}
+.card label {
+	cursor: pointer;
+	font-weight: 500;
+	font-size: 12px;
+}
+.card input {
+	accent-color: #68efc1;
+	margin: 0;
+}
+.card small {
+	line-height: 1.45;
+	overflow-wrap: anywhere;
+}
+.peer {
+	padding-top: 8px;
+	border-top: 1px solid #ffffff1f;
+	overflow-wrap: anywhere;
+}
+.peer div {
+	margin-top: 6px;
+}
+.card button,
+.banner button {
+	background: #37374e;
+	color: #edeaff;
+	cursor: pointer;
+	font: 600 12px system-ui;
+	border: 0;
+	border-radius: 9px;
+	padding: 7px 10px;
+}
+.card button:hover,
+.banner button:hover {
+	background: #514e73;
+}
+.banner {
+	position: fixed;
+	z-index: 925;
+	top: 54px;
+	left: 50%;
+	transform: translateX(-50%);
+	background: #1a1d2f;
+	border: 1px solid #43445d;
+	box-shadow: 0 4px 20px #0003;
+	padding: 6px 8px 6px 13px;
+	border-radius: 16px;
+	color: #95f0d1;
+	font: 550 12px system-ui;
+	max-width: 92vw;
+	overflow-wrap: anywhere;
+}
+.banner button {
+	white-space: nowrap;
+	display: flex;
+}
+.pointer {
+	position: fixed;
+	left: 0;
+	top: 0;
+	z-index: 890;
+	pointer-events: none;
+	transition: transform 72ms linear;
+	filter: drop-shadow(0 2px 3px #0005);
+	font: 650 12px system-ui;
+}
+.pointer b {
+	display: block;
+	margin: -3px 0 0 14px;
+	color: #11142a;
+	padding: 3px 8px;
+	border-radius: 3px 9px 9px;
+	max-width: 150px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.pointer i {
+	position: absolute;
+	left: -10px;
+	top: -10px;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	border: 2px solid currentColor;
+	animation: pulse 0.65s ease-out forwards;
+}
+@keyframes pulse {
+	to {
+		transform: scale(3);
+		opacity: 0;
+	}
+}
+@media (max-width: 740px) {
+	.banner {
+		top: auto;
+		bottom: 80px;
+		max-width: 94vw;
+		width: max-content;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.pointer {
+		transition: none;
+	}
+	.pointer i {
+		animation: none;
+	}
+}
+.drafts {
+	order: -1;
+	max-height: min(7rem, 15vh);
+	overflow: auto;
+	padding: 7px 12px;
+	border-left: 3px solid #84d9c4;
+	border-radius: 6px;
+	background: #202335;
+	color: #f3f2ff;
+	font: 13px / 1.45 system-ui;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+.drafts strong {
+	color: #99e9ce;
+	margin-right: 6px;
+}
+.drafts > div {
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 3;
+	overflow: hidden;
+}

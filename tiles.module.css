@@ -1,0 +1,231 @@
+.layer {
+	position: fixed;
+	z-index: 800;
+	pointer-events: none;
+	color: #f8f9ff;
+	font:
+		500 12px / 1.25 system-ui,
+		sans-serif;
+	text-align: left;
+}
+.tile {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	min-inline-size: 0;
+	color: inherit;
+	position: absolute;
+	pointer-events: auto;
+	user-select: none;
+	touch-action: none;
+	cursor: grab;
+	overflow: hidden;
+	isolation: isolate;
+	border-radius: 16px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: radial-gradient(ellipse at 30% 0%, #322c57, transparent 74%), #10172a;
+	box-shadow:
+		0 8px 26px #05091c44,
+		0 2px 6px #05091c33;
+}
+.tile:active {
+	cursor: grabbing;
+}
+.tile::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	pointer-events: none;
+	box-shadow: inset 0 0 0 1px #c3cfff40;
+	transition: box-shadow 0.14s;
+}
+.tile[data-speaking="true"]::after {
+	box-shadow: inset 0 0 0 2px #68efc1;
+}
+.tile[data-active="true"]::after {
+	box-shadow: inset 0 0 0 2px #b7a4ff;
+}
+.tile svg {
+	width: 16px;
+	height: 16px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	flex: none;
+}
+.tile video {
+	opacity: 0;
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	background: #090e1c;
+	pointer-events: none;
+}
+.avatar {
+	display: grid;
+	place-items: center;
+	aspect-ratio: 1;
+	height: 44%;
+	max-height: 90px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, #d6cbff, #b7a4ff 65%, #9983eb);
+	box-shadow: 0 0 0 5px #b7a4ff11;
+	color: #241d40;
+	font-size: 17px;
+	font-weight: 750;
+	letter-spacing: -0.04em;
+	transform: translateY(-10%);
+}
+.avatar svg {
+	width: 52%;
+	height: 52%;
+}
+.name {
+	position: absolute;
+	bottom: 7px;
+	left: 7px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	max-width: calc(100% - 52px);
+	border-radius: 8px;
+	padding: 4px 7px;
+	box-sizing: border-box;
+	background: #090f20c9;
+	backdrop-filter: blur(10px);
+	font-size: 11px;
+	font-weight: 600;
+}
+.name span {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.name svg {
+	width: 13px;
+	height: 13px;
+	color: #ff9ba9;
+}
+.name i {
+	width: 6px;
+	height: 6px;
+	background: #b7a4ff;
+	border-radius: 50%;
+	flex: none;
+}
+.tile[data-speaking="true"] i {
+	background: #68efc1;
+	box-shadow: 0 0 7px #68efc188;
+}
+.toggle {
+	position: absolute;
+	top: 5px;
+	right: 5px;
+	border: 0;
+	padding: 0;
+	cursor: pointer;
+	display: grid;
+	place-items: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	color: white;
+	background: #090f20a6;
+	transition: background 0.15s;
+}
+.toggle:hover,
+.toggle:focus-visible {
+	background: #b7a4ff;
+	color: #11182b;
+	outline: none;
+}
+.resize {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 32px;
+	height: 32px;
+	cursor: nwse-resize;
+}
+.resize::after {
+	content: "";
+	position: absolute;
+	bottom: 9px;
+	right: 6px;
+	width: 12px;
+	height: 3px;
+	border-block: 1.5px solid #ffffffba;
+	transform: rotate(-45deg);
+	filter: drop-shadow(0 1px 1px #10172a);
+}
+.tile[data-west="true"] .resize {
+	left: 0;
+	right: auto;
+	transform: scaleX(-1);
+	cursor: nesw-resize;
+}
+.tile[data-north="true"] .resize {
+	top: 0;
+	bottom: auto;
+	transform: scaleY(-1);
+	cursor: nesw-resize;
+}
+.tile[data-west="true"][data-north="true"] .resize {
+	transform: rotate(180deg);
+	cursor: nwse-resize;
+}
+.tile[data-west="true"][data-north="false"] .name {
+	right: 7px;
+	left: auto;
+}
+.tile[data-west="false"][data-north="true"][data-mini="false"] .toggle {
+	left: 5px;
+	right: auto;
+}
+.tile[data-mini="true"] {
+	justify-content: flex-start;
+	border-radius: 22px;
+}
+.tile[data-mini="true"] .avatar {
+	height: 28px;
+	transform: none;
+	margin-left: 7px;
+	box-shadow: none;
+	font-size: 11px;
+	flex: none;
+}
+.tile[data-mini="true"] .name {
+	position: static;
+	padding: 0;
+	margin-left: 7px;
+	background: none;
+	backdrop-filter: none;
+	max-width: calc(100% - 82px);
+}
+.tile[data-mini="true"] .toggle {
+	top: 7px;
+	right: 7px;
+}
+@media (pointer: coarse) {
+	.resize {
+		width: 38px;
+		height: 38px;
+	}
+	.toggle::before {
+		content: "";
+		position: absolute;
+		inset: -6px;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.tile::after,
+	.toggle {
+		transition: none;
+	}
+}

@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "solveit.pi-party",
+	"version": "0.1.0",
+	"title": "Pi Party",
+	"description": "Organize Pi chats into groups, channels and threads alongside voice, video and screen sharing.",
+	"requires": ["pi.harness", "pi.sessions", "pi.transcript", "pi.sign-in"]
+}

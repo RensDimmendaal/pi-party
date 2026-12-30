@@ -1,0 +1,71 @@
+.ink {
+	position: fixed;
+	inset: 0;
+	width: 100vw;
+	height: 100dvh;
+	z-index: 887;
+	pointer-events: none;
+}
+.ink[data-party-pen="on"] {
+	pointer-events: auto;
+	touch-action: none;
+	cursor: crosshair;
+	user-select: none;
+}
+.palette {
+	position: fixed;
+	bottom: calc(78px + env(safe-area-inset-bottom));
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 923;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	width: max-content;
+	max-width: calc(100vw - 20px);
+	padding: 6px;
+	background: #202436;
+	color: #f2edff;
+	border: 1px solid #635789;
+	box-shadow: 0 4px 20px #0005;
+	border-radius: 18px;
+	font: 600 12px system-ui;
+}
+.palette span {
+	width: 100%;
+	text-align: center;
+	padding: 3px;
+}
+.palette button {
+	cursor: pointer;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	height: 32px;
+	padding: 0;
+	border-radius: 16px;
+}
+.palette button:hover {
+	background: #ffffff18;
+}
+.palette .done {
+	padding: 0 10px;
+	margin-left: 4px;
+	background: #ffffff12;
+}
+.swatch {
+	width: 32px;
+	display: grid;
+	place-items: center;
+}
+.swatch i {
+	width: 19px;
+	height: 19px;
+	border-radius: 50%;
+}
+.swatch[aria-pressed="true"] i {
+	outline: 2px solid white;
+	outline-offset: 2px;
+}

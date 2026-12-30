@@ -1,0 +1,132 @@
+.layout {
+	display: grid;
+	grid-template-columns: minmax(130px, 29%) minmax(0, 1fr);
+	height: clamp(255px, calc(100dvh - 282px), 580px);
+	margin-top: 12px;
+	gap: 14px;
+}
+.tree,
+.log {
+	overflow: auto;
+	overscroll-behavior: contain;
+	scrollbar-width: thin;
+}
+.tree {
+	background: #111320;
+	border-radius: 12px;
+	padding: 6px;
+}
+.line {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	min-height: 34px;
+}
+.line > b {
+	flex: 1;
+}
+.line svg,
+.item svg {
+	flex: none;
+}
+.tree > .line {
+	padding-left: 8px;
+	color: var(--lilac);
+}
+.tree .item {
+	width: 100%;
+	justify-content: flex-start;
+	color: #bdc2d9;
+}
+.tree .item[aria-current] {
+	color: var(--mint);
+	background: #1c3536;
+}
+.main {
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+	min-width: 0;
+}
+.main .back {
+	color: var(--lilac);
+	white-space: normal;
+	overflow-wrap: anywhere;
+	align-self: flex-start;
+	padding: 3px;
+	font-size: 12px;
+}
+.log {
+	flex: 1;
+	min-height: 0;
+	border-top: 1px solid #303349;
+	margin: 5px 0 10px;
+}
+.log article {
+	padding: 5px 8px 9px;
+	border-bottom: 1px solid #282b3e;
+}
+.log article:hover {
+	background: #202334;
+}
+.log b {
+	color: var(--lilac);
+}
+.log b[data-pi="true"] {
+	color: var(--mint);
+}
+.body {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	line-height: 1.55;
+	user-select: text;
+}
+.layout p {
+	color: #c3c8df;
+	line-height: 1.6;
+}
+.layout form {
+	gap: 3px;
+	background: #212438;
+}
+.layout textarea {
+	flex: 1;
+	min-width: 0;
+	background: none;
+	border: 0;
+	outline: none;
+	padding: 8px;
+	resize: none;
+	color: inherit;
+	font: inherit;
+}
+.layout button[aria-pressed="true"],
+.layout button[type="submit"] {
+	color: var(--mint);
+	background: #234744;
+}
+.layout [role="alert"] {
+	color: #ff98aa;
+}
+.create {
+	overflow: auto;
+	overflow-wrap: anywhere;
+}
+@media (max-width: 540px) {
+	.layout {
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: auto 1fr;
+		gap: 5px;
+	}
+	.tree {
+		display: flex;
+		max-height: 76px;
+		align-items: center;
+	}
+	.tree .item,
+	.tree > .line {
+		width: auto;
+		flex: none;
+		max-width: 165px;
+	}
+}
