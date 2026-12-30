@@ -11,11 +11,11 @@ Every channel and thread is a Pi chat. Talk to each other, then bring **@Pi** in
 
 ### See a teammate’s live cursor and follow them from page to page
 
-![The live cursor labeled Trijntje in a Party chat, with Jump and Follow in the room menu](docs/screenshots/follow.png)
+![The live cursor labeled Freek in a Party chat, with Jump and Follow in the room menu](docs/screenshots/follow.png)
 
 ### Draw together on the page or a shared screen
 
-![Following Trijntje while circling the mobile review thread with the blue pen](docs/screenshots/drawing.png)
+![Following Freek while circling the mobile review thread with the blue pen](docs/screenshots/drawing.png)
 
 ### Groups, channels and threads with @Pi
 
