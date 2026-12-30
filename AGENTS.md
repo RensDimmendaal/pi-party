@@ -18,3 +18,10 @@ This is `solveit.pi-party`, a Pi Roam plugin. Read [the field guide](docs/guide.
 ## Check changes
 
 Use Node and Pi Roam versions compatible with `package.json`. Run `npm ci --ignore-scripts`, `npm run check`, `npm test`, then `CHROMIUM_BIN=/path/to/chromium npm run test:page`. The test wrapper builds an isolated plugin copy. Keep new tests in `test/`. For UI changes exercise the app and the compact panel, including navigation during a call. Report any skipped checks or untested real-device behavior.
+
+## Sharing and setup caveats
+
+- Voice rooms are open to everyone signed in to the Pi. New Party chats are shared in the selected workspace. Linking an existing chat does not grant access, and new threads do not copy parent history.
+- Location sharing can reveal page names. Draft previews default to on while sharing. Turn them off before typing sensitive content.
+- Pi can read intervening people messages on its next turn. Voice invitations require a configured Voice Mode service and separate transcription opt-in.
+- Check the Node requirement in `package.json`. Use HTTPS or localhost for capture. Calls default to direct WebRTC; see the [network guide](docs/guide.md#network-setup) for ICE, TURN and LiveKit.
