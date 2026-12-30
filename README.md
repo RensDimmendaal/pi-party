@@ -5,7 +5,7 @@
 Pi Party is for small teams, friends and study groups using the same Pi Roam as a multiplayer workspace. You can see who’s around, drop into a call, and look at the same thing without leaving the chat where the work is happening.
 
 > [!WARNING]
-> **This is slop.** Built with AI, experimental, and best tried with people you trust. Expect rough edges. Voice rooms are open to everyone signed in to your Pi, even if you joined from a private workspace.
+> This is slop. Use it however you like.
 
 ![The Pi Party app showing groups, nested channels and a launch discussion with an unsent request for Pi](docs/screenshots/channels.png)
 
@@ -45,7 +45,7 @@ pi-roam plugin install "$PWD"
 
 Open Pi Roam over HTTPS or localhost. Have two people open **Party → Voice rooms → The Lounge**. Joining doesn’t start the mic or camera. For a solo test, use two tabs and headphones.
 
-**Before sharing:** new channels are shared sessions in the selected workspace. Linking an existing chat doesn’t grant access to it. Location sharing can reveal page names, and live draft previews are enabled by default while sharing. Turn previews off before typing anything sensitive.
+**Before sharing:** Anyone signed in to your Pi can join any voice room. new channels are shared sessions in the selected workspace. Linking an existing chat doesn’t grant access to it. Location sharing can reveal page names, and live draft previews are enabled by default while sharing. Turn previews off before typing anything sensitive.
 
 Calls use direct WebRTC by default. If you can see each other but can’t hear each other, see the [network guide](docs/guide.md#network-setup) for ICE, TURN and LiveKit. The [field guide](docs/guide.md) also covers controls, reconnects, privacy and development.
 
