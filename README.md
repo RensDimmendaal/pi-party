@@ -7,26 +7,25 @@ Pi Party is for people who use Pi Roam together. You can see who’s around, dro
 > [!WARNING]
 > This is slop. Use it however you like.
 
+## What it looks like
+
+### Groups, channels and threads with @Pi
+
 ![The Pi Party app showing groups, nested channels and a launch discussion with an unsent request for Pi](docs/screenshots/channels.png)
 
-## What it feels like
-
-Say you’re reviewing a landing page. A teammate says, “The spacing looks off on mobile.” Which spacing? Instead of trading screenshots:
-
-1. **Hop into Studio.** Talk over voice or turn on video. The little camera tiles travel with you as you move around Pi Roam.
-2. **Go where they are.** They share their location and cursor. Hit **Jump** to open the same page once, or **Follow** to move with them. You still control your own browser.
-3. **Circle the problem.** Draw on the page or a shared screen. Everyone looking at it in the room sees the mark, then it fades away.
-4. **Keep the decision.** Start a thread on the original message. Type `@Pi turn our feedback into a checklist` in the Party composer when you want the agent to help.
+### Drawing on a shared page during a call
 
 ![The annotation pen circling the mobile review thread during a Studio call](docs/screenshots/drawing.png)
+
+### Voice rooms, camera controls and cursor sharing
+
+![Pi Party’s room menu and call controls over the chat](docs/screenshots/room.png)
 
 ## Two ways in
 
 **Home → Pi Party** opens the full app. Create a group for a team or project, then add channels, subchannels and threads. You can also add a **Party group** as a thing in a workspace. Link an existing Pi chat or start a new one. Unlinking a chat leaves its history intact.
 
 **Party in the title bar** is the quick way to find people, join a room or share your screen from anywhere in Pi Roam. The compact Channels tab lists `#` sessions in the current workspace. Open the full app for the group hierarchy.
-
-![Pi Party’s room menu and call controls over the chat](docs/screenshots/room.png)
 
 ## Where does Pi fit in?
 
