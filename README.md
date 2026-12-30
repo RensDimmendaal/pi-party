@@ -1,6 +1,6 @@
 # Pi Party
 
-Pi Party makes Pi Roam feel alive. See who’s around, hop into a video call, follow a teammate from page to page and draw on what you’re looking at together.
+Pi Party makes Pi Roam feel alive. Hop into a video call, see where your teammates are pointing, follow them from page to page and draw together right on the screen.
 
 Every channel and thread is a Pi chat. Talk to each other, then bring **@Pi** into the conversation when you want help.
 
@@ -9,15 +9,19 @@ Every channel and thread is a Pi chat. Talk to each other, then bring **@Pi** in
 
 ## What it looks like
 
+### See a teammate’s live cursor and follow them from page to page
+
+![Maya’s cursor in a Party chat, with Jump and Follow in the room menu](docs/screenshots/follow.png)
+
+### Draw together on the page or a shared screen
+
+![Following Maya while circling the mobile review thread with the blue pen](docs/screenshots/drawing.png)
+
 ### Groups, channels and threads with @Pi
 
 ![The Pi Party app showing groups, nested channels and a launch discussion with an unsent request for Pi](docs/screenshots/channels.png)
 
-### Drawing on a shared page during a call
-
-![The annotation pen circling the mobile review thread during a Studio call](docs/screenshots/drawing.png)
-
-### Voice rooms, camera controls and cursor sharing
+### Voice rooms and call controls
 
 ![Pi Party’s room menu and call controls over the chat](docs/screenshots/room.png)
 
@@ -36,6 +40,12 @@ Open **Home → Pi Party**, create a group and add a channel. Start a new chat o
 
 ### Jump into a call
 
-Open **Party → Voice rooms → The Lounge** from the title bar and have a teammate join you. Turn on your mic or camera in the bottom bar. Try the pen to circle something on the page, or choose **Follow** when your teammate shares their location.
+Open **Party → Voice rooms → The Lounge** from the title bar and have a teammate join you. Turn on your mic or camera in the bottom bar.
+
+### Point, follow and draw
+
+- **Point:** Open the room menu and turn on **Share my location & cursor**. People on the same page can see your mouse move and click.
+- **Follow:** When a teammate shares, choose **Jump** to go there once or **Follow** to stay with them as they navigate. Press **Esc** to stop following.
+- **Draw:** Pick the pen in the call bar, choose a color and drag to draw. Your marks fade after a few seconds.
 
 AI agents: read [AGENTS.md](AGENTS.md) before making changes.
